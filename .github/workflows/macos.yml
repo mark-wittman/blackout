@@ -1,0 +1,22 @@
+name: macOS
+on: [push, pull_request]
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: macos-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Run tests and build the universal app
+        run: ./Source/build.sh --release
+      - name: Check the packaged download
+        working-directory: build
+        run: |
+          shasum -a 256 -c *.sha256
+          ditto -x -k Blackout-*.zip extracted
+          codesign --verify --strict --all-architectures extracted/Blackout.app
+          lipo extracted/Blackout.app/Contents/MacOS/Blackout -verify_arch arm64 x86_64

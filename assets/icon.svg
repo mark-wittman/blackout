@@ -1,4 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#ea580c"/>
-  <text x="32" y="32" dy="0.35em" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="32" font-weight="600" fill="#ffffff">B</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="sky" x2=".3" y2="1">
+      <stop stop-color="#30354c"/>
+      <stop offset=".6" stop-color="#131426"/>
+      <stop offset="1" stop-color="#090b18"/>
+    </linearGradient>
+    <linearGradient id="edge" x2=".3" y2="1">
+      <stop stop-color="#6a6e82"/>
+      <stop offset=".6" stop-color="#272840"/>
+      <stop offset="1" stop-color="#131528"/>
+    </linearGradient>
+    <radialGradient id="corona">
+      <stop offset=".46" stop-color="#fff3cb"/>
+      <stop offset=".56" stop-color="#ffb466"/>
+      <stop offset=".66" stop-color="#ff7143" stop-opacity=".56"/>
+      <stop offset=".79" stop-color="#ff6940" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#f15436" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sun" x1=".1" x2=".94" y1=".1" y2=".84">
+      <stop stop-color="#ff8b52"/>
+      <stop offset=".37" stop-color="#fff0ba"/>
+      <stop offset=".62" stop-color="#fffde8"/>
+      <stop offset=".98" stop-color="#ff9867"/>
+    </linearGradient>
+    <linearGradient id="moon" x1=".78" x2=".28" y1="0" y2="1">
+      <stop stop-color="#27293e"/>
+      <stop offset=".57" stop-color="#101323"/>
+      <stop offset="1" stop-color="#060715"/>
+    </linearGradient>
+    <radialGradient id="flare">
+      <stop stop-color="#fff"/>
+      <stop offset=".21" stop-color="#fff9df" stop-opacity=".84"/>
+      <stop offset="1" stop-color="#ffb44b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="186" fill="url(#edge)"/>
+  <rect x="104" y="105" width="816" height="815" rx="182" fill="url(#sky)"/>
+  <circle cx="498" cy="531" r="390" fill="url(#corona)"/>
+  <circle cx="504" cy="523" r="253" fill="url(#sun)"/>
+  <circle cx="547" cy="477" r="243" fill="url(#moon)"/>
+  <circle cx="317" cy="695" r="103" fill="url(#flare)"/>
+  <path fill="#fffee9" d="M317 601 C324 677 331 686 403 695 C331 703 324 713 317 785 C309 713 302 703 230 695 C302 686 309 677 317 601Z"/>
 </svg>

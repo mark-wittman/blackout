@@ -1,0 +1,5 @@
+.DS_Store
+/build/
+/Source/*.app/
+/Source/TestMap
+/Source/TestLevels
